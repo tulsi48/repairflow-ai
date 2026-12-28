@@ -1,0 +1,10 @@
+{"input": "Fridge leaking, near Park, 09", "output": {"problem": "Fridge leaking", "landmark": "Park", "slot": "09", "flag": "ok"}}
+{"input": "पंखा खराब, पास मंदिर, 09", "output": {"problem": "पंखा खराब", "landmark": "मंदिर", "slot": "09", "flag": "ok"}}
+{"input": "Washer noisy, near School, 09", "output": {"problem": "Washer noisy", "landmark": "School", "slot": "09", "flag": "ok"}}
+{"input": "AC leaking, near Bank, 09", "output": {"problem": "AC leaking", "landmark": "Bank", "slot": "09", "flag": "ok"}}
+{"input": "Actually, I will not be home", "output": {"problem": null, "landmark": null, "slot": null, "flag": "away"}}
+{"input": "Come sometime after lunch, maybe", "output": {"problem": null, "landmark": null, "slot": null, "flag": "unclear"}}
+{"input": "Burning smell from oven, near Lake, 14", "output": {"problem": "Burning smell from oven", "landmark": "Lake", "slot": "14", "flag": "urgent"}}
+{"input": "मशीन खराब, पास बाजार, 14", "output": {"problem": "मशीन खराब", "landmark": "बाजार", "slot": "14", "flag": "ok"}}
+{"input": "AC noisy, near Gate, 16", "output": {"problem": "AC noisy", "landmark": "Gate", "slot": "16", "flag": "ok"}}
+{"input": "Fan stuck, near Library, 11", "output": {"problem": "Fan stuck", "landmark": "Library", "slot": "11", "flag": "ok"}}

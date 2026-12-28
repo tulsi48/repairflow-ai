@@ -1,0 +1,24 @@
+{
+  "_id": "2026-12-29-batch-9",
+  "day": "2026-12-29",
+  "group": "batch",
+  "id": 9,
+  "key": "1",
+  "text": "Burning smell from oven, near Lake, 14",
+  "question": "",
+  "chat": [
+    "Press 1 to confirm tomorrow\u2019s visit, 2 to cancel, 3 to reschedule.",
+    "1",
+    "Confirmed. Let us check the details.",
+    "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? \u0909\u092a\u0915\u0930\u0923 \u0915\u0940 \u0938\u092e\u0938\u094d\u092f\u093e, \u092a\u093e\u0938 \u0915\u0940 \u0928\u093f\u0936\u093e\u0928\u0940 \u0914\u0930 \u0938\u092e\u092f \u092c\u0924\u093e\u090f\u0902\u0964",
+    "Burning smell from oven, near Lake, 14"
+  ],
+  "details": {
+    "problem": "Burning smell from oven",
+    "landmark": "Lake",
+    "slot": "14",
+    "flag": "urgent"
+  },
+  "action": "human",
+  "reason": "Urgent hazard. Escalate immediately."
+}

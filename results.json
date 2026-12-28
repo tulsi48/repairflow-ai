@@ -1,0 +1,441 @@
+{
+  "day": "2026-12-29",
+  "batch": [
+    {
+      "id": 1,
+      "key": "1",
+      "text": "Fridge leaking, near Park, 09",
+      "question": "What is the inspection fee?",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Fridge leaking, near Park, 09",
+        "What is the inspection fee?",
+        "Inspection costs ₹299. / जांच शुल्क ₹299 है।"
+      ],
+      "details": {
+        "problem": "Fridge leaking",
+        "landmark": "Park",
+        "slot": "09",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "Requested slot available.",
+      "tech": 1,
+      "slot": "09",
+      "source": "inspection"
+    },
+    {
+      "id": 2,
+      "key": "1",
+      "text": "पंखा खराब, पास मंदिर, 09",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "पंखा खराब, पास मंदिर, 09"
+      ],
+      "details": {
+        "problem": "पंखा खराब",
+        "landmark": "मंदिर",
+        "slot": "09",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "Requested slot available.",
+      "tech": 2,
+      "slot": "09"
+    },
+    {
+      "id": 3,
+      "key": "1",
+      "text": "Washer noisy, near School, 09",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Washer noisy, near School, 09"
+      ],
+      "details": {
+        "problem": "Washer noisy",
+        "landmark": "School",
+        "slot": "09",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "Requested slot available.",
+      "tech": 3,
+      "slot": "09"
+    },
+    {
+      "id": 4,
+      "key": "3",
+      "text": "AC leaking, near Bank, 09",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let us check a new time.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "AC leaking, near Bank, 09"
+      ],
+      "details": {
+        "problem": "AC leaking",
+        "landmark": "Bank",
+        "slot": "09",
+        "flag": "ok"
+      },
+      "action": "human",
+      "reason": "Requested slot full. Ask for another time."
+    },
+    {
+      "id": 5,
+      "key": "7",
+      "text": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. Please use 1, 2 or 3."
+      ],
+      "action": "human",
+      "reason": "Invalid key. Please use 1, 2 or 3."
+    },
+    {
+      "id": 6,
+      "key": "",
+      "text": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer recorded."
+      ],
+      "action": "human",
+      "reason": "No answer recorded."
+    },
+    {
+      "id": 7,
+      "key": "1",
+      "text": "Actually, I will not be home",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Actually, I will not be home"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "flag": "away"
+      },
+      "action": "human",
+      "reason": "Availability contradicts visit. Verify before dispatch."
+    },
+    {
+      "id": 8,
+      "key": "1",
+      "text": "Come sometime after lunch, maybe",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Come sometime after lunch, maybe"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "flag": "unclear"
+      },
+      "action": "human",
+      "reason": "Clarify problem, landmark or exact time."
+    },
+    {
+      "id": 9,
+      "key": "1",
+      "text": "Burning smell from oven, near Lake, 14",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Burning smell from oven, near Lake, 14"
+      ],
+      "details": {
+        "problem": "Burning smell from oven",
+        "landmark": "Lake",
+        "slot": "14",
+        "flag": "urgent"
+      },
+      "action": "human",
+      "reason": "Urgent hazard. Escalate immediately."
+    },
+    {
+      "id": 10,
+      "key": "2",
+      "text": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "Your visit is cancelled."
+      ],
+      "action": "cancel",
+      "reason": "Customer cancelled."
+    },
+    {
+      "id": 11,
+      "key": "1",
+      "text": "TV flickers, near Mall, 11",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "TV flickers, near Mall, 11"
+      ],
+      "details": {
+        "problem": "TV flickers",
+        "landmark": "Mall",
+        "slot": "11",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "First available technician for FIFO standby request.",
+      "tech": 1,
+      "slot": "11"
+    },
+    {
+      "id": 12,
+      "key": "3",
+      "text": "मशीन खराब, पास बाजार, 14",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let us check a new time.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "मशीन खराब, पास बाजार, 14"
+      ],
+      "details": {
+        "problem": "मशीन खराब",
+        "landmark": "बाजार",
+        "slot": "14",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "First available technician for FIFO standby request.",
+      "tech": 1,
+      "slot": "14"
+    },
+    {
+      "id": 13,
+      "key": "1",
+      "text": "AC noisy, near Gate, 16",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "AC noisy, near Gate, 16"
+      ],
+      "details": {
+        "problem": "AC noisy",
+        "landmark": "Gate",
+        "slot": "16",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "First available technician for FIFO standby request.",
+      "tech": 1,
+      "slot": "16"
+    },
+    {
+      "id": 14,
+      "key": "1",
+      "text": "Fan stuck, near Library, 11",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Fan stuck, near Library, 11"
+      ],
+      "details": {
+        "problem": "Fan stuck",
+        "landmark": "Library",
+        "slot": "11",
+        "flag": "ok"
+      },
+      "action": "book",
+      "reason": "First available technician for FIFO standby request.",
+      "tech": 2,
+      "slot": "11"
+    }
+  ],
+  "cases": [
+    {
+      "id": 5,
+      "key": "7",
+      "text": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. Please use 1, 2 or 3."
+      ],
+      "action": "human",
+      "reason": "Invalid key. Please use 1, 2 or 3."
+    },
+    {
+      "id": 6,
+      "key": "",
+      "text": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer recorded."
+      ],
+      "action": "human",
+      "reason": "No answer recorded."
+    },
+    {
+      "id": 7,
+      "key": "1",
+      "text": "Actually, I will not be home",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Actually, I will not be home"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "flag": "away"
+      },
+      "action": "human",
+      "reason": "Availability contradicts visit. Verify before dispatch."
+    },
+    {
+      "id": 8,
+      "key": "1",
+      "text": "Come sometime after lunch, maybe",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Come sometime after lunch, maybe"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "flag": "unclear"
+      },
+      "action": "human",
+      "reason": "Clarify problem, landmark or exact time."
+    },
+    {
+      "id": 4,
+      "key": "3",
+      "text": "AC leaking, near Bank, 09",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let us check a new time.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "AC leaking, near Bank, 09"
+      ],
+      "details": {
+        "problem": "AC leaking",
+        "landmark": "Bank",
+        "slot": "09",
+        "flag": "ok"
+      },
+      "action": "human",
+      "reason": "Requested slot full. Ask for another time."
+    },
+    {
+      "id": 9,
+      "key": "1",
+      "text": "Burning smell from oven, near Lake, 14",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Burning smell from oven, near Lake, 14"
+      ],
+      "details": {
+        "problem": "Burning smell from oven",
+        "landmark": "Lake",
+        "slot": "14",
+        "flag": "urgent"
+      },
+      "action": "human",
+      "reason": "Urgent hazard. Escalate immediately."
+    },
+    {
+      "id": 15,
+      "key": "1",
+      "text": "Fridge leaking, near Park, 09",
+      "question": "How much will the repair cost?",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Confirmed. Let us check the details.",
+        "What is the appliance problem, nearby landmark and preferred slot (09, 11, 14 or 16)? उपकरण की समस्या, पास की निशानी और समय बताएं।",
+        "Fridge leaking, near Park, 09",
+        "How much will the repair cost?",
+        "I do not know from the FAQ. A person will follow up."
+      ],
+      "details": {
+        "problem": "Fridge leaking",
+        "landmark": "Park",
+        "slot": "09",
+        "flag": "ok"
+      },
+      "action": "human",
+      "reason": "No grounded FAQ answer. Request human quote.",
+      "source": ""
+    },
+    {
+      "id": 16,
+      "key": "1",
+      "text": "Do not call me again",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "We will stop calling."
+      ],
+      "action": "stop",
+      "reason": "Suppress future calls."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+digraph G {
+graph [bgcolor="#f4f7fa",pad=.35,ranksep=.45]
+node [shape=box style="filled,rounded" color="#16475c" fillcolor="#16475c" fontcolor=white fontname="Helvetica" margin=".2,.14"]
+edge [fontname="Helvetica" fontsize=10 color="#486579"]
+a[label="10 visits, then FIFO standby"]
+b[label="Call • capture key or timeout"]
+c[label="Detail • Hindi / English → JSON\nFAQ retrieval + grounded answer"]
+d[label="Decision • flags + slot availability"]
+e[label="Human queue\nUrgent cases first" fillcolor="#a34123"]
+f[label="Reserve / cancel / suppress" fillcolor="#067664"]
+h[label="Batch → PostgreSQL + MongoDB"]
+a->b
+b->c[label="  1 or 3"]
+b->d[label="  2 / invalid / timeout / stop"]
+c->d
+d->e[label="  review"]
+d->f[label="  resolved"]
+e->h
+f->h
+}
